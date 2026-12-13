@@ -295,6 +295,7 @@ CREATE OR REPLACE PACKAGE BODY lotto_pkg IS
 	IS
 		v_now results.draw_at%TYPE;
 	BEGIN
+		v_now		:= 		SYSTIMESTAMP;
 		
 		DELETE FROM coupon_numbers cn
 		WHERE NOT EXISTS (
